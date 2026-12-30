@@ -1,4 +1,4 @@
-package uz.gaipov.iam_service.advice;
+package uz.gaipov.iam_service;
 
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
